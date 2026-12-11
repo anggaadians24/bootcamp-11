@@ -6,14 +6,32 @@
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+:root {
+  color-scheme: dark;
+  --color-bg: #070b17;
+  --color-surface: rgba(15, 23, 42, 0.88);
+  --color-border: rgba(103, 232, 249, 0.18);
+  --color-text: #e2e8f0;
+  --color-muted: #9aa9bd;
+  --color-cyan: #67e8f9;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  color: #333333;
+  color: var(--color-text);
   line-height: 1.6;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
+  background-image:
+    linear-gradient(rgba(103, 232, 249, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103, 232, 249, 0.035) 1px, transparent 1px),
+    radial-gradient(ellipse at 50% 0%, rgba(76, 29, 149, 0.24), transparent 55%);
+  background-size:
+    40px 40px,
+    40px 40px,
+    auto;
 }
 
 .container {
@@ -24,12 +42,13 @@ body {
 
 /* SECTION 1: NAVBAR */
 .navbar {
-  background-color: #ffffff;
-  border-bottom: 1px solid #e0e0e0;
+  background-color: rgba(7, 11, 23, 0.88);
+  border-bottom: 1px solid var(--color-border);
   padding: 18px 0;
   position: sticky;
   top: 0;
   z-index: 100;
+  backdrop-filter: blur(16px);
 }
 
 .nav-container {
@@ -41,8 +60,9 @@ body {
 .brand {
   font-size: 1.4rem;
   font-weight: bold;
-  color: #0066cc;
+  color: var(--color-cyan);
   text-decoration: none;
+  text-shadow: 0 0 18px rgba(103, 232, 249, 0.4);
 }
 
 .nav-links {
@@ -53,19 +73,22 @@ body {
 
 .nav-links a {
   text-decoration: none;
-  color: #333333;
+  color: var(--color-text);
   font-weight: 500;
-  transition: color 0.3s ease;
+  transition:
+    color 0.3s ease,
+    text-shadow 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: #0066cc;
+  color: var(--color-cyan);
+  text-shadow: 0 0 12px rgba(103, 232, 249, 0.55);
 }
 
 /* SECTION 2: HERO / HEADER */
 .hero-section {
-  padding: 60px 0;
-  border-bottom: 1px solid #e0e0e0;
+  padding: 100px 0;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .hero-container {
@@ -80,30 +103,37 @@ body {
 }
 
 .hero-text h2 {
-  font-size: 2.2rem;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
   margin-bottom: 15px;
-  color: #1a1a1a;
+  line-height: 1.15;
+  color: var(--color-text);
+  text-shadow: 0 0 28px rgba(103, 232, 249, 0.2);
 }
 
 .hero-text p {
   font-size: 1.05rem;
-  color: #555555;
+  color: var(--color-muted);
   margin-bottom: 25px;
 }
 
 .btn-primary {
   display: inline-block;
-  background-color: #0066cc;
+  background: linear-gradient(110deg, #0891b2, #7c3aed);
   color: #ffffff;
   padding: 12px 24px;
   text-decoration: none;
   font-weight: bold;
-  border-radius: 6px;
-  transition: background-color 0.3s ease;
+  border: 1px solid rgba(103, 232, 249, 0.5);
+  border-radius: 4px;
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.2);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .btn-primary:hover {
-  background-color: #004c99;
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.42);
 }
 
 .hero-image {
@@ -115,8 +145,11 @@ body {
   width: 100%;
   max-width: 500px;
   height: auto;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(103, 232, 249, 0.48);
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 6px rgba(103, 232, 249, 0.04),
+    0 0 38px rgba(103, 232, 249, 0.2);
 }
 
 /* HEADER UMUM UNTUK SECTION */
@@ -129,17 +162,18 @@ body {
 .section-header h2 {
   font-size: 1.8rem;
   margin-bottom: 15px;
-  color: #1a1a1a;
+  color: var(--color-cyan);
+  text-shadow: 0 0 20px rgba(103, 232, 249, 0.22);
 }
 
 .section-header p {
-  color: #555555;
+  color: var(--color-muted);
 }
 
 /* SECTION 3: BIODATA (6 BOX) */
 .biodata-section {
   padding: 60px 0;
-  border-bottom: 1px solid #e0e0e0;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .biodata-grid {
@@ -149,29 +183,32 @@ body {
 }
 
 .biodata-box {
-  background-color: #eeeeee;
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(17, 24, 39, 0.72));
   padding: 25px 20px;
   text-align: center;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   transition:
     transform 0.2s ease,
-    box-shadow 0.2s ease;
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .biodata-box:hover {
   transform: translateY(-3px);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-color: rgba(103, 232, 249, 0.55);
+  box-shadow: 0 8px 28px rgba(34, 211, 238, 0.12);
 }
 
 .biodata-box strong {
   display: block;
   font-size: 1.1rem;
-  color: #0066cc;
+  color: var(--color-cyan);
   margin-bottom: 5px;
 }
 
 .biodata-box span {
-  color: #444444;
+  color: var(--color-muted);
   font-size: 0.95rem;
 }
 
@@ -187,18 +224,20 @@ body {
 }
 
 .portofolio-card {
-  border: 1px solid #dddddd;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   overflow: hidden;
-  background-color: #ffffff;
+  background: var(--color-surface);
   transition:
     transform 0.2s ease,
-    box-shadow 0.2s ease;
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .portofolio-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  border-color: rgba(167, 139, 250, 0.65);
+  box-shadow: 0 12px 32px rgba(124, 58, 237, 0.18);
 }
 
 .portofolio-card img {
@@ -216,56 +255,141 @@ body {
 .card-content h3 {
   font-size: 1.2rem;
   margin-bottom: 8px;
-  color: #1a1a1a;
+  color: var(--color-cyan);
 }
 
 .card-content p {
-  color: #666666;
+  color: var(--color-muted);
   font-size: 0.95rem;
 }
 
 /* FOOTER */
 .footer {
-  background-color: #1a1a1a;
-  color: #ffffff;
+  background-color: rgba(7, 11, 23, 0.92);
+  color: var(--color-muted);
   padding: 24px 0;
+  border-top: 1px solid var(--color-border);
 }
 
 .footer-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
+  text-align: center;
 }
 
-.footer a {
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 500;
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+  .biodata-grid,
+  .portofolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-.footer a:hover {
-  color: #66aaff;
-}
-
-/* RESPONSIVE DESIGN (Tampilan Tablet & HP) */
 @media (max-width: 768px) {
   .hero-container {
     flex-direction: column;
     text-align: center;
+    gap: 32px;
+  }
+
+  .hero-section {
+    padding: 64px 0;
   }
 
   .hero-image {
     text-align: center;
+    width: 100%;
+  }
+
+  .hero-image img {
+    max-width: 440px;
+  }
+
+  .biodata-grid,
+  .portofolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .biodata-section,
+  .portofolio-section {
+    padding: 48px 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .navbar {
+    padding: 14px 0;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+  }
+
+  .hero-section {
+    padding: 48px 0;
+  }
+
+  .hero-text h2 {
+    font-size: clamp(1.9rem, 9vw, 2.4rem);
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    padding: 11px 18px;
   }
 
   .biodata-grid,
   .portofolio-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 
-  .footer-container {
-    flex-direction: column;
-    text-align: center;
+  .biodata-section,
+  .portofolio-section {
+    padding: 40px 0;
+  }
+
+  .section-header {
+    margin-bottom: 28px;
+  }
+
+  .section-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .portofolio-card img {
+    height: 190px;
+  }
+
+  .footer {
+    padding: 20px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
   }
 }
