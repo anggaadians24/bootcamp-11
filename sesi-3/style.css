@@ -1,0 +1,224 @@
+/* Base Typography & Colors */
+:root {
+  --dark-primary: #0b1f3a;
+  --dark-hover: #173b63;
+  --gray-bg: #f3f7fc;
+  --pill-bg: #e6eef7;
+  --text-gray: #405670;
+  --border-color: #d5e0ec;
+  --bs-primary: #123b67;
+  --bs-primary-rgb: 18, 59, 103;
+  --bs-body-color: var(--dark-primary);
+  --bs-border-color: var(--border-color);
+  --bs-border-color-translucent: rgba(11, 31, 58, 0.12);
+  --bs-link-color: #123b67;
+  --bs-link-color-rgb: 18, 59, 103;
+  --bs-link-hover-color: #0b1f3a;
+  --bs-link-hover-color-rgb: 11, 31, 58;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--dark-primary);
+  background-color: #ffffff;
+}
+
+/* Keep Bootstrap text utilities within the navy-and-white palette. */
+.text-dark {
+  color: var(--dark-primary) !important;
+}
+
+.text-secondary,
+.text-muted {
+  color: var(--text-gray) !important;
+}
+
+/* Custom Backgrounds & Utilities */
+.bg-dark-custom {
+  background-color: var(--dark-primary) !important;
+}
+
+.bg-light-gray {
+  background-color: var(--gray-bg) !important;
+}
+
+.py-lg-6 {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
+
+.shadow-xs {
+  box-shadow: 0 2px 8px rgba(11, 31, 58, 0.08);
+}
+
+/* Navbar */
+.navbar-dark .navbar-nav .nav-link {
+  color: #d1d5db;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+
+/* Buttons */
+.btn-dark-custom {
+  background-color: var(--dark-primary);
+  color: #ffffff;
+  border: 1px solid var(--dark-primary);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-dark-custom:hover {
+  background-color: var(--dark-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-outline-custom {
+  background-color: #ffffff;
+  color: var(--dark-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--pill-bg);
+  border-color: var(--dark-primary);
+  color: var(--dark-primary);
+}
+
+/* Hero Image Offset Frame Effect */
+.hero-img-wrapper {
+  position: relative;
+  width: 280px;
+  height: 320px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-img-backdrop {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: 100%;
+  height: 100%;
+  background-color: var(--dark-primary);
+  border: 6px solid #ffffff;
+  z-index: 1;
+}
+
+.hero-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 6px solid #ffffff;
+  z-index: 2;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Pill Badge */
+.section-pill {
+  display: inline-block;
+  background-color: var(--dark-primary);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.35rem 1.1rem;
+  border-radius: 9999px;
+}
+
+/* Role Badges (About Section) */
+.role-badge {
+  display: inline-block;
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  color: var(--text-gray);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.45rem 1rem;
+  border-radius: 8px;
+}
+
+/* Project Card Image */
+.project-img-box {
+  height: 240px;
+  background-color: var(--pill-bg);
+}
+
+/* Skills Tabs & Icons */
+.skill-tabs .nav-link {
+  color: #9ca3af;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid transparent;
+}
+
+.skill-tabs .nav-link.active {
+  color: var(--dark-primary);
+  border-bottom: 2px solid var(--dark-primary);
+}
+
+.skill-icon {
+  font-size: 3rem;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.skill-item:hover .skill-icon {
+  transform: translateY(-4px);
+}
+
+/* Form Inputs */
+.custom-input {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--dark-primary);
+  background-color: #ffffff;
+}
+
+.custom-input:focus {
+  border-color: var(--dark-primary);
+  box-shadow: 0 0 0 3px rgba(11, 31, 58, 0.12);
+}
+
+.custom-input::placeholder {
+  color: #667b94;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .hero-img-wrapper {
+    width: 240px;
+    height: 280px;
+    margin-right: 16px;
+    margin-bottom: 16px;
+  }
+
+  .hero-img-backdrop {
+    top: 16px;
+    left: 16px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .project-img-box {
+    height: 190px;
+  }
+}

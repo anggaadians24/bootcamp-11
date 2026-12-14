@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angga Adiansya - Web Developer Portfolio</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark-custom sticky-top py-3"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4 tracking-tight" href="#"
+          >&lt;AA /&gt;</a
+        >
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav gap-lg-4 text-center mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skill</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5 py-lg-6 bg-white">
+      <div class="container py-lg-4">
+        <div class="row align-items-center gy-5">
+          <!-- Left Column: Intro Text -->
+          <div class="col-lg-7 order-2 order-lg-1">
+            <h1 class="display-4 fw-bold text-dark mb-3">
+              Hi, I'm Angga Adiansya <span class="wave-emoji">👋</span>
+            </h1>
+            <p class="text-secondary fs-6 lh-base mb-4 pe-lg-5">
+              I am a passionate Web Developer with a strong interest in modern
+              web technologies, clean code, and interactive user interfaces.
+            </p>
+            <div class="d-flex flex-wrap gap-3 pt-2">
+              <a
+                href="#work"
+                class="btn btn-outline-custom px-4 py-2 d-inline-flex align-items-center gap-2"
+              >
+                <i class="bi bi-grid"></i> View My Work
+              </a>
+              <a
+                href="#contact"
+                class="btn btn-dark-custom px-4 py-2 d-inline-flex align-items-center gap-2"
+              >
+                <i class="bi bi-envelope"></i> Contact Me
+              </a>
+            </div>
+          </div>
+          <!-- Right Column: Profile Image with Offset Backdrop -->
+          <div
+            class="col-lg-5 order-1 order-lg-2 d-flex justify-content-center justify-content-lg-end"
+          >
+            <div class="hero-img-wrapper">
+              <div class="hero-img-backdrop"></div>
+              <img
+                src="img/pp.jpeg"
+                alt="Foto profil Angga Adiansya"
+                class="hero-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5 py-lg-6 bg-light-gray">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-pill">About me</span>
+        </div>
+
+        <div class="row gy-5">
+          <!-- Left Column -->
+          <div class="col-lg-5">
+            <h2 class="h3 fw-bold text-dark mb-4">
+              Curious about me?<br />Here you have it:
+            </h2>
+            <p class="text-secondary lh-base">
+              An Informatics Engineering graduate transitioning into a Full
+              Stack Developer role, with hands-on experience in IT Support,
+              website management, and software troubleshooting. Skilled in web
+              development technologies and network fundamentals, with a strong
+              background in programming and robotics development.
+            </p>
+          </div>
+
+          <!-- Right Column -->
+          <div class="col-lg-7">
+            <!-- What I Do -->
+            <div class="mb-4">
+              <h3
+                class="h6 fw-bold text-dark d-flex align-items-center gap-2 mb-3"
+              >
+                <i class="bi bi-code-slash fs-5"></i> What I Do
+              </h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="role-badge">IT Enthusiast</span>
+                <span class="role-badge">Web Developer</span>
+                <span class="role-badge">Transitioning to Full Stack Developer</span>
+              </div>
+            </div>
+
+            <!-- Education -->
+            <div class="mb-4">
+              <h3
+                class="h6 fw-bold text-dark d-flex align-items-center gap-2 mb-3"
+              >
+                <i class="bi bi-mortarboard fs-5"></i> Education
+              </h3>
+              <div
+                class="card border-light-subtle shadow-xs rounded-3 p-3 p-md-4 bg-white"
+              >
+                <div
+                  class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-start mb-1"
+                >
+                  <h4 class="h6 fw-bold text-dark mb-0">
+                    Informatics Engineering
+                  </h4>
+                  <span class="text-muted small mt-1 mt-sm-0">Graduate</span>
+                </div>
+                <p class="text-secondary small mb-0">
+                  Graduate transitioning into a Full Stack Developer role.
+                </p>
+              </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div
+                  class="card border-light-subtle shadow-xs rounded-3 p-3 bg-white h-100"
+                >
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <div class="h4 fw-bold text-dark mb-0">IT Enthusiast</div>
+                      <div class="text-secondary small">Current Role</div>
+                    </div>
+                    <i class="bi bi-person-gear fs-4 text-secondary"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div
+                  class="card border-light-subtle shadow-xs rounded-3 p-3 bg-white h-100"
+                >
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <div class="h4 fw-bold text-dark mb-0">Photography</div>
+                      <div class="text-secondary small">Hobby</div>
+                    </div>
+                    <i class="bi bi-camera fs-4 text-secondary"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div
+                  class="card border-light-subtle shadow-xs rounded-3 p-3 bg-white h-100"
+                >
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <div class="h4 fw-bold text-dark mb-0">Indonesia</div>
+                      <div class="text-secondary small">Address</div>
+                    </div>
+                    <i class="bi bi-geo-alt fs-4 text-secondary"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div
+                  class="card border-light-subtle shadow-xs rounded-3 p-3 bg-white h-100"
+                >
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div>
+                      <div class="h4 fw-bold text-dark mb-0">Full Stack Developer</div>
+                      <div class="text-secondary small">Career Direction</div>
+                    </div>
+                    <i class="bi bi-code-slash fs-4 text-secondary"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 py-lg-6 bg-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-pill mb-3">Relevant Experience</span>
+          <p class="text-secondary fs-6">
+            Hands-on experience in IT Support, website management, and software
+            troubleshooting.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10 d-flex flex-column gap-4">
+            <!-- Experience Card 1 -->
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-4 p-md-5 bg-white"
+            >
+              <div class="row gy-3">
+                <div class="col-md-3">
+                  <span class="text-secondary fw-bold fs-5">Support</span>
+                </div>
+                <div class="col-md-6 order-3 order-md-2">
+                  <h3 class="h5 fw-bold text-dark mb-3">
+                    IT Support
+                  </h3>
+                  <ul
+                    class="text-secondary small ps-3 mb-0 d-flex flex-column gap-2"
+                  >
+                    <li>Hands-on experience in IT Support.</li>
+                  </ul>
+                </div>
+                <div class="col-md-3 text-md-end order-2 order-md-3">
+                  <span class="text-secondary small">Hands-on experience</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience Card 2 -->
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-4 p-md-5 bg-white"
+            >
+              <div class="row gy-3">
+                <div class="col-md-3">
+                  <span class="text-secondary fw-bold fs-5">Web</span>
+                </div>
+                <div class="col-md-6 order-3 order-md-2">
+                  <h3 class="h5 fw-bold text-dark mb-3">Website Management</h3>
+                  <ul
+                    class="text-secondary small ps-3 mb-0 d-flex flex-column gap-2"
+                  >
+                    <li>Hands-on experience in website management.</li>
+                  </ul>
+                </div>
+                <div class="col-md-3 text-md-end order-2 order-md-3">
+                  <span class="text-secondary small">Hands-on experience</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience Card 3 -->
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-4 p-md-5 bg-white"
+            >
+              <div class="row gy-3">
+                <div class="col-md-3">
+                  <span class="text-secondary fw-bold fs-5">Software</span>
+                </div>
+                <div class="col-md-6 order-3 order-md-2">
+                  <h3 class="h5 fw-bold text-dark mb-3">
+                    Software Troubleshooting
+                  </h3>
+                  <ul
+                    class="text-secondary small ps-3 mb-0 d-flex flex-column gap-2"
+                  >
+                    <li>Hands-on experience in software troubleshooting.</li>
+                  </ul>
+                </div>
+                <div class="col-md-3 text-md-end order-2 order-md-3">
+                  <span class="text-secondary small">Hands-on experience</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Portfolio Section -->
+    <section id="work" class="py-5 py-lg-6 bg-light-gray">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-pill mb-3">Work</span>
+          <p class="text-secondary fs-6">
+            Some of the projects in my portfolio:
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project Card 1 -->
+          <div class="col-lg-6">
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-3 p-md-4 bg-white h-100"
+            >
+              <div class="project-img-box rounded-3 overflow-hidden mb-3">
+                <img
+                  src="img/contoh1.jpeg"
+                  class="img-fluid w-100 h-100 object-fit-cover"
+                  alt="Project 1"
+                />
+              </div>
+              <h3 class="h5 fw-bold text-dark mb-2">Project 1</h3>
+              <p class="text-secondary small mb-4 flex-grow-1">
+                Description of project 1.
+              </p>
+              <div class="row g-2">
+                <div class="col-6">
+                  <a
+                    href="#"
+                    class="btn btn-outline-custom w-100 py-2 d-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-github"></i> Code
+                  </a>
+                </div>
+                <div class="col-6">
+                  <a
+                    href="#"
+                    class="btn btn-dark-custom w-100 py-2 d-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="col-lg-6">
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-3 p-md-4 bg-white h-100"
+            >
+              <div class="project-img-box rounded-3 overflow-hidden mb-3">
+                <img
+                  src="img/contoh2.jpeg"
+                  class="img-fluid w-100 h-100 object-fit-cover"
+                  alt="Project 2"
+                />
+              </div>
+              <h3 class="h5 fw-bold text-dark mb-2">Project 2</h3>
+              <p class="text-secondary small mb-4 flex-grow-1">
+                Description of project 2.
+              </p>
+              <div class="row g-2">
+                <div class="col-6">
+                  <a
+                    href="#"
+                    class="btn btn-outline-custom w-100 py-2 d-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-github"></i> Code
+                  </a>
+                </div>
+                <div class="col-6">
+                  <a
+                    href="#"
+                    class="btn btn-dark-custom w-100 py-2 d-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="col-lg-6">
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-3 p-md-4 bg-white h-100"
+            >
+              <div class="project-img-box rounded-3 overflow-hidden mb-3">
+                <img
+                  src="img/contoh3.jpeg"
+                  class="img-fluid w-100 h-100 object-fit-cover"
+                  alt="Project 3"
+                />
+              </div>
+              <h3 class="h5 fw-bold text-dark mb-2">Project 3</h3>
+              <p class="text-secondary small mb-4 flex-grow-1">
+                Description of project 3.
+              </p>
+              <div class="row g-2">
+                <div class="col-6">
+                  <a
+                    href="#"
+                    class="btn btn-outline-custom w-100 py-2 d-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-github"></i> Code
+                  </a>
+                </div>
+                <div class="col-6">
+                  <a
+                    href="#"
+                    class="btn btn-dark-custom w-100 py-2 d-flex align-items-center justify-content-center gap-2"
+                  >
+                    <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 py-lg-6 bg-white">
+      <div class="container">
+        <div class="text-center mb-4">
+          <span class="section-pill mb-3">Skills</span>
+          <p class="text-secondary fs-6">
+            Areas of knowledge and hands-on experience:
+          </p>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <ul
+          class="nav nav-underline skill-tabs justify-content-center border-bottom mb-5"
+          id="skillTab"
+          role="tablist"
+        >
+          <li class="nav-item flex-fill text-center" role="presentation">
+            <button
+              class="nav-link active w-100 pb-3"
+              id="frontend-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#frontend-pane"
+              type="button"
+              role="tab"
+            >
+              CORE SKILLS
+            </button>
+          </li>
+          <li class="nav-item flex-fill text-center" role="presentation">
+            <button
+              class="nav-link w-100 pb-3"
+              id="backend-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#backend-pane"
+              type="button"
+              role="tab"
+            >
+              IT EXPERIENCE
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tabs Content -->
+        <div class="tab-content" id="skillTabContent">
+          <div
+            class="tab-pane fade show active"
+            id="frontend-pane"
+            role="tabpanel"
+          >
+            <div
+              class="row row-cols-2 row-cols-sm-4 g-4 text-center justify-content-center"
+            >
+              <div class="col skill-item">
+                <i class="bi bi-code-slash skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">Web Development</p>
+              </div>
+              <div class="col skill-item">
+                <i class="bi bi-diagram-3 skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">
+                  Network Fundamentals
+                </p>
+              </div>
+              <div class="col skill-item">
+                <i class="bi bi-terminal skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">Programming</p>
+              </div>
+              <div class="col skill-item">
+                <i class="bi bi-cpu skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">
+                  Robotics Development
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="backend-pane" role="tabpanel">
+            <div
+              class="row row-cols-2 row-cols-sm-3 g-4 text-center justify-content-center"
+            >
+              <div class="col skill-item">
+                <i class="bi bi-headset skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">IT Support</p>
+              </div>
+              <div class="col skill-item">
+                <i class="bi bi-globe2 skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">Website Management</p>
+              </div>
+              <div class="col skill-item">
+                <i class="bi bi-tools skill-icon"></i>
+                <p class="small text-secondary mt-2 mb-0">
+                  Software Troubleshooting
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 py-lg-6 bg-light-gray">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-pill mb-3">Get in touch</span>
+          <p class="text-secondary fs-6 mx-auto" style="max-width: 540px">
+            Feel free to contact me about web development, IT Support, or
+            technical projects. You can also email me at
+            <a href="mailto:anggamu55@gmail.com">anggamu55@gmail.com</a>.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div
+              class="card border-light-subtle shadow-xs rounded-4 p-4 p-md-5 bg-white"
+            >
+              <form>
+                <div class="mb-3">
+                  <label
+                    for="nameInput"
+                    class="form-label small fw-medium text-dark"
+                    >Name</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control custom-input"
+                    id="nameInput"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label
+                    for="emailInput"
+                    class="form-label small fw-medium text-dark"
+                    >Email</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control custom-input"
+                    id="emailInput"
+                    placeholder="Example : yourname@mail.com"
+                    required
+                  />
+                </div>
+                <div class="mb-4">
+                  <label
+                    for="messageInput"
+                    class="form-label small fw-medium text-dark"
+                    >Message</label
+                  >
+                  <textarea
+                    class="form-control custom-input"
+                    id="messageInput"
+                    rows="4"
+                    placeholder="Tell me about your project or just say hello!"
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-dark-custom w-100 py-3 fw-medium d-flex align-items-center justify-content-center gap-2"
+                >
+                  Send Message <i class="bi bi-send"></i>
+                </button>
+              </form>
+            </div>
+
+            <div class="text-center mt-5">
+              <p class="text-secondary small mb-3">
+                Angga Adiansya · Web Developer
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-custom text-white-50 py-3 text-center small">
+      <div class="container">&copy; 2026 | Angga Adiansya</div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
