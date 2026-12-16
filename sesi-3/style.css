@@ -25,6 +25,9 @@ body {
   font-family: "Inter", sans-serif;
   color: var(--dark-primary);
   background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 /* Keep Bootstrap text utilities within the navy-and-white palette. */
@@ -176,19 +179,97 @@ body {
 .skill-icon {
   font-size: 3rem;
   display: inline-block;
-  transition: transform 0.2s ease;
 }
 
 .tool-logo {
   width: 3rem;
   height: 3rem;
   object-fit: contain;
-  transition: transform 0.2s ease;
+}
+
+.skill-item {
+  border-radius: 0.75rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.skill-item:hover {
+  transform: translateY(-6px) scale(1.02);
+  background-color: var(--gray-bg);
+  box-shadow: 0 8px 20px rgba(11, 31, 58, 0.12);
+}
+
+.skill-icon,
+.tool-logo {
+  transition: transform 0.25s ease;
 }
 
 .skill-item:hover .skill-icon,
 .skill-item:hover .tool-logo {
-  transform: translateY(-4px);
+  transform: scale(1.08);
+}
+
+.tab-pane.active.show .skill-item {
+  animation: skill-item-enter 0.45s ease backwards;
+}
+
+.tab-pane.active.show .skill-item:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(5) {
+  animation-delay: 0.2s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(6) {
+  animation-delay: 0.25s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(7) {
+  animation-delay: 0.3s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(8) {
+  animation-delay: 0.35s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(9) {
+  animation-delay: 0.4s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(10) {
+  animation-delay: 0.45s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(11) {
+  animation-delay: 0.5s;
+}
+
+.tab-pane.active.show .skill-item:nth-child(12) {
+  animation-delay: 0.55s;
+}
+
+@keyframes skill-item-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Form Inputs */
@@ -228,5 +309,14 @@ body {
 @media (max-width: 575.98px) {
   .project-img-box {
     height: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-item,
+  .skill-icon,
+  .tool-logo {
+    animation: none !important;
+    transition: none;
   }
 }
