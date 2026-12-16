@@ -179,7 +179,15 @@ body {
   transition: transform 0.2s ease;
 }
 
-.skill-item:hover .skill-icon {
+.tool-logo {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.skill-item:hover .skill-icon,
+.skill-item:hover .tool-logo {
   transform: translateY(-4px);
 }
 

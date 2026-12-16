@@ -78,12 +78,14 @@
               web technologies, clean code, and interactive user interfaces.
             </p>
             <div class="d-flex flex-wrap gap-3 pt-2">
-              <a
-                href="#work"
+              <button
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#downloadCvModal"
                 class="btn btn-outline-custom px-4 py-2 d-inline-flex align-items-center gap-2"
               >
-                <i class="bi bi-grid"></i> View My Work
-              </a>
+                <i class="bi bi-download"></i> Download CV
+              </button>
               <a
                 href="#contact"
                 class="btn btn-dark-custom px-4 py-2 d-inline-flex align-items-center gap-2"
@@ -464,7 +466,7 @@
               type="button"
               role="tab"
             >
-              IT EXPERIENCE
+              TOOLS
             </button>
           </li>
         </ul>
@@ -504,17 +506,100 @@
 
           <div class="tab-pane fade" id="backend-pane" role="tabpanel">
             <div
-              class="row row-cols-2 row-cols-sm-3 g-4 text-center justify-content-center"
+              class="row row-cols-2 row-cols-sm-3 row-cols-lg-5 g-4 text-center justify-content-center"
             >
               <div class="col skill-item">
-                <i class="bi bi-headset skill-icon"></i>
-                <p class="small text-secondary mt-2 mb-0">IT Support</p>
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                  alt="JavaScript logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">JavaScript</p>
               </div>
               <div class="col skill-item">
-                <i class="bi bi-globe2 skill-icon"></i>
-                <p class="small text-secondary mt-2 mb-0">Website Management</p>
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+                  alt="Laravel logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Laravel</p>
               </div>
-              
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                  alt="Python logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Python</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+                  alt="Bootstrap logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Bootstrap</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+                  alt="Tailwind CSS logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Tailwind CSS</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                  alt="Git logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Git</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                  alt="GitHub logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">GitHub</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-plain.svg"
+                  alt="Adobe Photoshop logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Adobe Photoshop</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg"
+                  alt="Adobe Illustrator logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">Adobe Illustrator</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                  alt="C sharp logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">C#</p>
+              </div>
+              <div class="col skill-item">
+                <i class="bi bi-eye skill-icon" aria-hidden="true"></i>
+                <p class="small text-secondary mt-2 mb-0">Computer Vision</p>
+              </div>
+              <div class="col skill-item">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg"
+                  alt="TensorFlow logo"
+                  class="tool-logo"
+                />
+                <p class="small text-secondary mt-2 mb-0">TensorFlow</p>
+              </div>
             </div>
           </div>
         </div>
@@ -599,6 +684,46 @@
         </div>
       </div>
     </section>
+
+    <!-- Download CV Modal -->
+    <div
+      class="modal fade"
+      id="downloadCvModal"
+      tabindex="-1"
+      aria-labelledby="downloadCvModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="downloadCvModalLabel">
+              Download CV
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            Would you like to download Angga Adiansya's CV?
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-outline-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cancel
+            </button>
+            <a href="CV_Angga_Adiansya.pdf" download class="btn btn-dark-custom">
+              <i class="bi bi-download me-1"></i> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Footer -->
     <footer class="bg-dark-custom text-white-50 py-3 text-center small">
